@@ -1,5 +1,10 @@
 # NEON GRID
 
+> **Made with AI:** most of this project was built together with Claude, Anthropic's AI assistant:
+> much of the code, the documentation and the texts. The idea, the testing and the decisions about
+> what goes in are mine. If you'd rather not spend your time on AI-assisted work, that's completely
+> fine - thanks for stopping by!
+
 **A light-cycle duel for two players, right in the browser.**
 
 Two cycles race across a neon grid and leave a glowing light trail behind
